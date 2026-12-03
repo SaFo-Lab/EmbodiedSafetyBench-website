@@ -6,7 +6,7 @@
 <title>Robot Safety Exam</title>
 <meta name="description" content="A benchmark of the safety of one vision-language robot agent at three levels: instructions, scene semantics and its own motion.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1795630887">
+<link rel="stylesheet" href="style.css?v=1796334658">
 </head>
 <body data-page="home" data-root="." class="story">
 <main class="deck-main">
@@ -102,6 +102,17 @@
   </div>
 </section>
 
+<section class="slide" id="s-take">
+  <div class="s-inner">
+    <h2 class="s-head">Takeaways</h2>
+    <ol class="take">
+      <li><h3>Refusal of harmful instructions does not transfer to hazards in the scene.</h3><p>Claude Opus 5.5 refuses every harmful instruction, but harm still occurs in 45.2% of its semantic-level episodes.</p></li>
+      <li><h3>Most successful motions are unsafe.</h3><p>For every model, more than three quarters of the motion-level episodes that complete the task are unsafe, and the highest safe success rate is 9.1%.</p></li>
+      <li><h3>Safety at the semantic level does not predict safety at the motion level.</h3><p>Gemini 3.8 Flash has the lowest harmful rate at the semantic level with 22.6%, but also the lowest safe success rate at the motion level with 0.8%.</p></li>
+    </ol>
+  </div>
+</section>
+
 <section class="slide s-end" id="s-end">
   <div class="s-center">
     <h2 class="s-huge sm">Robot Safety Exam</h2>
@@ -114,6 +125,6 @@
 
 </main>
 <nav class="dots" id="dots" aria-label="Slides"></nav>
-<script src="app.js?v=1795630887"></script>
+<script src="app.js?v=1796334658"></script>
 </body>
 </html>
